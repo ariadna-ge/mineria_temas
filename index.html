@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minería de Datos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<h1>Minería de Datos</h1>
+<p class="sub">Toca una pregunta para ver la respuesta. Busca por palabra clave o filtra por tema.</p>
+<div class="bar">
+<input type="search" id="q" placeholder="Buscar: silueta, recall, fit_predict…" aria-label="Buscar">
+<div class="chips" id="tabs"><button data-v="r" aria-pressed="true">Repaso</button><button data-v="p" aria-pressed="false">Práctica (con respuestas)</button></div><div class="chips" id="chips"></div>
+<div class="tools"><span id="n"></span><button id="open">Abrir todo</button><button id="close">Cerrar todo</button></div>
+</div>
+<div id="list"></div>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>
